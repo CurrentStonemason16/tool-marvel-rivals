@@ -1,0 +1,15 @@
+{
+  "build": "cx8g-18d295",
+  "stack": [
+    "ruby",
+    "bash",
+    "typescript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 349,
+  "rev": "f3cu-61ee"
+}
