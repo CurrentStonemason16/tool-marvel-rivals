@@ -1,0 +1,7 @@
+# cx8g-18d295
+*.tsbuildinfo
+.bundle/
+tmp/
+dist/
+*.gem
+# agz4-7f29
